@@ -9,7 +9,6 @@ public interface IProductBuilder
     IProductBuilder Price(decimal _price);
 
     Product GetProduct();
-
 }
 
 public class Product
